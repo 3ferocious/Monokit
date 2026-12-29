@@ -1,82 +1,40 @@
-# Monokit
-Free 8D automatic converting tool.
-# 🎧 MONOKIT — Hear It Orbit.
+# 🎧 8D Audio Converter
 
-<p align="center">
-  **Transform ordinary audio into an immersive 8D listening experience.**
-  <br />
-  Free. Simple. Built for sound.
-  <br /><br />
-  <a href="https://monokit-8d.vercel.app/">🌐 Live Website</a>
-</p>
+### ✨ Transform Ordinary Audio Into an Extraordinary 8D Experience.
 
----
+Welcome to **8D Audio Converter** — a free online tool designed to give your favourite audio tracks an immersive spatial listening experience.
 
-## ✨ About
+Turn ordinary music into a dynamic 8D-style audio experience with a smooth left-to-right movement effect that makes your headphones come alive!
 
-**MONOKIT** is a free, AI-powered 8D audio conversion tool designed to transform your ordinary audio tracks into an immersive spatial listening experience.
+🌐 **100% Free | Browser-Based | Easy to Use**
 
-Upload your favorite audio, process it, and experience your music in a whole new dimension.
+## 🚀 Why Choose 8D Audio Converter?
 
-No complicated software. No expensive subscriptions. Just upload and experience.
+- 🎧 **Immersive 8D Audio** – Experience dynamic stereo movement.
+- 🆓 **Completely Free** – Enjoy the converter without subscriptions.
+- ⚡ **Simple & Fast** – Convert audio with an easy-to-use interface.
+- 🌐 **No Installation Required** – Use it directly in your browser.
+- 🎵 **Bring Audio to Life** – Give your favourite tracks a different listening experience.
+- 💻 **Easy Accessibility** – Designed for a straightforward conversion workflow.
 
-## 🚀 Features
+## 🎶 How It Works
 
-- 🎵 **8D Audio Conversion** — Transform regular audio into 8D audio.
-- 🤖 **AI-Powered Experience** — Designed to make audio transformation simple and accessible.
-- 🆓 **Completely Free** — Enjoy audio conversion without subscriptions.
-- 🔒 **On-Device Processing** — Audio is processed on your device.
-- 📂 **Multiple Formats** — Supports MP3, WAV, FLAC, AAC, OGG and M4A.
-- ⚡ **Easy Upload** — Drag and drop your audio files or select them manually.
-- 📦 **Large File Support** — Supports audio files up to 200 MB.
-- 🎨 **Minimal Interface** — A sleek, dark-themed experience focused on simplicity.
+1. Open the 8D Audio Converter.
+2. Upload your favourite audio file.
+3. Start the conversion process.
+4. Experience the 8D-style audio.
+5. Download your converted audio (if supported).
 
-## 🖥️ Preview
+## 🎧 Best Experienced With Headphones
 
-<p align="center">
-  <img src="screenshot.png" alt="MONOKIT Website Preview" width="100%" />
-</p>
+For the best spatial listening experience, use stereo headphones or earphones.
 
-## 🎼 How It Works
+## 💙 Our Mission
 
-1. Visit [MONOKIT](https://monokit-8d.vercel.app/).
-2. Upload your audio file.
-3. Let MONOKIT process your audio.
-4. Experience your transformed 8D audio.
+Our goal is to make 8D-style audio conversion accessible to everyone — without expensive software, unnecessary subscriptions, or complicated workflows.
 
-## 📁 Supported Audio Formats
+## 🌟 Free. Simple. Immersive.
 
-| Format | Support |
-|---|---|
-| MP3 | ✅ |
-| WAV | ✅ |
-| FLAC | ✅ |
-| AAC | ✅ |
-| OGG | ✅ |
-| M4A | ✅ |
+Enjoy your music from a different perspective!
 
-**Maximum file size:** 200 MB
-
-## 🌐 Live Demo
-
-Experience MONOKIT here:
-
-**https://monokit-8d.vercel.app/**
-
-## 🔐 Privacy
-
-MONOKIT is designed with on-device audio processing, helping keep uploaded audio on your device rather than requiring it to be sent to a remote processing server.
-
-## 💡 Vision
-
-Making immersive audio experiences accessible to everyone, without expensive tools or complicated workflows.
-
----
-
-<p align="center">
-  **MONOKIT**
-  <br />
-  *Hear it orbit.*
-  <br /><br />
-  Made with ❤️ for better sound.
-</p>
+**Made with ❤️ for music lovers.**
